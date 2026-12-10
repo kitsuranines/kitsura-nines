@@ -109,4 +109,4 @@ document.getElementById("again").onclick=function(){show(false);msg.textContent=
 go.onclick=function(){var size=sel.value;if(!cat||S[cat].indexOf(size)<0)return;var key=cat+size.replace(/ /g,"_");go.disabled=true;msg.textContent="Sending...";
 var tries=0;(function attempt(){get().then(function(m){m[key]=(m[key]||0)+1;return put(m)}).then(function(){localStorage.setItem("kn_slip","1");msg.textContent="";show(true)}).catch(function(){if(++tries<3)return setTimeout(attempt,800);msg.textContent="Couldn't send it. An ad blocker might be in the way; try allowing kitsuranines.com and send again.";go.disabled=false})})()};
 })();
-</script><script src="js/fx.js?v=1" defer></script><script data-goatcounter="https://kitsuranines.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><script src="js/live.js?v=1" defer></script></body></html>
+</script><script src="js/fx.js?v=1" defer></script><script data-goatcounter="https://kitsuranines.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><script src="js/live.js?v=1" defer></script><script src="js/nav-more.js?v=1" defer></script></body></html>
