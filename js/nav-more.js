@@ -5,7 +5,7 @@
   var items=[
     {label:'UwU Market',href:'https://uwumarket.us/collections/kitsura-nines',ext:true},
     {label:'Ref Sheets / Lore',href:'static-hollow/'},
-    {label:'Cameos',href:'cameos.html'},
+    {label:'Videos',href:'cameos.html'},
     {label:'Guest Book',href:'guestbook/'}
   ];
   var css=
